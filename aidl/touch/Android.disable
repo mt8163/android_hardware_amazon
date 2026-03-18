@@ -1,0 +1,44 @@
+/*
+ * SPDX-FileCopyrightText: 2025 The Project
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+aidl_interface {
+    name: "vendor.amazon.touch.mediatek",
+    vendor_available: true,
+    srcs: ["vendor/amazon/touch/mediatek/*.aidl"],
+    stability: "vintf",
+    owner: "amazon",
+
+    backend: {
+        ndk: {
+            enabled: true,
+        },
+        java: {
+            sdk_version: "module_current",
+        },
+    },
+    frozen: false,
+}
+
+cc_binary {
+    name: "vendor.amazon.touch.mediatek-service.amazon",
+    relative_install_path: "hw",
+    init_rc: ["vendor.amazon.touch.mediatek-service.amazon.rc"],
+    vintf_fragments: ["vendor.amazon.touch.mediatek-service.amazon.xml"],
+    vendor: true,
+    srcs: [
+        "service.cpp",
+        "gt9xx.cpp",
+        "KeyDisabler.cpp",
+        "KeySwapper.cpp",
+        "TouchscreenGesture.cpp",
+    ],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libbinder_ndk",
+        "libutils",
+        "vendor.amazon.touch.mediatek-ndk",
+    ],
+}

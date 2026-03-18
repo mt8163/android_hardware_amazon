@@ -1,0 +1,27 @@
+cc_library_shared {
+    name: "libstagefrighthw",
+
+    srcs: [
+        "MtkOMXPlugin.cpp",
+    ],
+
+    include_dirs: [
+        "frameworks/av/media/module/foundation/include/media/stagefright/foundation/",
+        "frameworks/av/media/module/foundation/include",
+        "frameworks/av/media/libstagefright/include",
+        "frameworks/native/include/media/hardware",
+        "frameworks/native/include",
+        "vendor/amazon/mt8163/proprietary/frameworks/native/include/media/openmax",
+    ],
+
+    shared_libs: [
+        "libbinder",
+        "libutils",
+        "libcutils",
+        "liblog",
+        "libdl",
+        "libui",
+    ],
+
+    vendor: true,
+}
