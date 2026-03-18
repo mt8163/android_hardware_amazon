@@ -71,7 +71,7 @@ ScopedAStatus Usb::enableUsbData(const string& in_portName, bool in_enable,
     string pullup, controller;
     bool result = true;
 
-    ALOGI("Userspace turn %s USB data signaling. opID:%ld", in_enable ? "on" : "off",
+    ALOGI("Userspace turn %s USB data signaling. opID:%lld", in_enable ? "on" : "off",
           in_transactionId);
 
     controller = GetProperty("sys.usb.controller", "");
