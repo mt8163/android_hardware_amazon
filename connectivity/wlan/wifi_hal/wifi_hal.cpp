@@ -1135,7 +1135,7 @@ wifi_error wifi_get_supported_feature_set(wifi_interface_handle handle, feature_
 
     memcpy(pset, &set, sizeof(feature_set));
 
-    ALOGI("[WIFI HAL]wifi_get_supported_feature_set: handle=%p, feature_set=0x%x", handle, *pset);
+    ALOGI("[WIFI HAL]wifi_get_supported_feature_set: handle=%p, feature_set=0x%llx", handle, *pset);
     return WIFI_SUCCESS;
 #endif
 }
