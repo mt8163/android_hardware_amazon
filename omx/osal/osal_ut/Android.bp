@@ -1,0 +1,24 @@
+cc_binary {
+    name: "osal_ut",
+ 
+    vendor: true,
+    owner: "mtk",
+
+    srcs: [
+        "osal_ut.cpp",
+    ],
+
+    // LOCAL_SHARED_LIBRARIES
+    shared_libs: [
+        "libbinder",
+        "libutils",
+        "libcutils",
+        "libdl",
+        "libui",
+    ],
+
+    // LOCAL_STATIC_LIBRARIES
+    static_libs: [
+        "libMtkOmxOsalUtils",
+    ],
+}

@@ -1,0 +1,23 @@
+cc_library_static {
+    name: "libMtkOmxOsalUtils",
+
+    vendor: true,
+    owner: "mtk",
+
+    srcs: [
+        "osal_utils.cpp",
+    ],
+
+    include_dirs: [
+        "vendor/amazon/mt8163/proprietary/frameworks/native/include/media/openmax",
+    ],
+
+    shared_libs: [
+        "liblog",
+        "libdl",
+        "libutils",
+        "libcutils",
+    ],
+
+    export_include_dirs: ["."],
+}

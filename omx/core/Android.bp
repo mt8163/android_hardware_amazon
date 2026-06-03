@@ -1,0 +1,24 @@
+cc_library_shared {
+    name: "libMtkOmxCore",
+    vendor: true,
+
+    srcs: [
+        "src/MtkOmxCore.cpp",
+    ],
+    
+    include_dirs: [
+        "hardware/amazon/omx/osal",
+        "hardware/amazon/omx/videocodec/include",
+        "vendor/amazon/mt8163/proprietary/frameworks/native/include/media/openmax",
+    ],
+
+    shared_libs: [
+        "libbinder",
+        "libutils",
+        "libcutils",
+        "libdl",
+        "libui",
+        "libion",
+        "liblog",
+    ],
+}
