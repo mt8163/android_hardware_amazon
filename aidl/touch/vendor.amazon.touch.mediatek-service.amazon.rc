@@ -1,0 +1,6 @@
+service vendor.amazon.touch.mediatek-service.amazon /vendor/bin/hw/vendor.amazon.touch.mediatek-service.amazon
+    class hal
+    user system
+    group system input
+    oneshot
+

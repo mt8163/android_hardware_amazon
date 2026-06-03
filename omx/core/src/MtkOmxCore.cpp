@@ -1068,7 +1068,7 @@ OMX_ERRORTYPE Mtk_OMX_GetHandle(OMX_HANDLETYPE *pHandle, OMX_STRING cComponentNa
         // Here we compare the minimum of system free buffe from low-memory thresold & retained memory.
         getMemInfo(&memFree, &cached);
         getIonInfo(&IonMMHeapInPool);
-       ALOGD("[Marcus] gHandleCount:%d lowBond:%ld Free:%ld",gHandleCount,(getMinFreeMem()+getSysRetainMem()+safeBond),(MAX(memFree, cached)+IonMMHeapInPool));
+       ALOGD("[Marcus] gHandleCount:%d lowBond:%lld Free:%ld",gHandleCount,(getMinFreeMem()+getSysRetainMem()+safeBond),(MAX(memFree, cached)+IonMMHeapInPool));
 
         if ((int64_t)(MAX(memFree, cached)+IonMMHeapInPool) < (minMemFree + safeBond)) {
 #endif

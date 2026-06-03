@@ -1,3 +1,10 @@
+soong_namespace {
+    imports: [
+        "hardware/google/pixel",
+        "hardware/google/interfaces",
+    ],
+}
+
 cc_binary {
     name: "android.hardware.thermal-service.mediatek",
     srcs: [

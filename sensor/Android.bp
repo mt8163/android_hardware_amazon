@@ -27,10 +27,17 @@
 // OR REFUND ANY SOFTWARE LICENSE FEES OR SERVICE CHARGE PAID BY RECEIVER TO
 // MEDIATEK FOR SUCH MEDIATEK SOFTWARE AT ISSUE.
 //
+//
 // The following software/firmware and/or related documentation ("MediaTek Software")
 // have been modified by MediaTek Inc. All revisions are subject to any receiver's
 // applicable license agreements with MediaTek Inc.
 //
+
+soong_namespace {
+    imports: [
+        "vendor/amazon/karnak",
+    ],
+}
 
 // HAL module implemenation, not prelinked and stored in
 // hw/<SENSORS_HARDWARE_MODULE_ID>.<ro.hardware>.so
